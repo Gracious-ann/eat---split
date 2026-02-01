@@ -1,17 +1,17 @@
 import FriendsItem from './FriendsItem';
 
-function FriendsList({ friends }) {
+function FriendsList({ friends, IdSplitBill, setIdSplitBill }) {
   return (
-    <div className='sidebar'>
-      <ul>
-        {friends.map(friend => (
-          <FriendsItem
-            key={friend.id}
-            friend={friend}
-          />
-        ))}
-      </ul>
-    </div>
+    <ul>
+      {friends.map(friend => (
+        <FriendsItem
+          IdSplitBill={IdSplitBill}
+          setIdSplitBill={setIdSplitBill}
+          key={friend.id}
+          friend={friend}
+        />
+      ))}
+    </ul>
   );
 }
 
